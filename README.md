@@ -14,6 +14,12 @@ I'm **Hamza**, a Computer Science undergraduate at **SRM Institute of Science an
 
 I like the space where **retrieval, machine learning and product engineering** meet: taking a model or an idea and building something people can actually use. Currently exploring **AI/ML, data and software internships across India**.
 
+### Now building
+
+<a href="https://github.com/quantumHamza2/migration-audit"><img src="assets/migration-audit.svg" width="100%" alt="Migration Audit — checks that every product came across correctly when a store moves to Shopify from WooCommerce, Square or Adobe Commerce" /></a>
+
+**[Migration Audit](https://github.com/quantumHamza2/migration-audit)** checks a store's catalog after a platform switch. It compares the old platform's product export with the new Shopify catalog and flags missing products, changed prices, hidden items and SKU problems, then re-checks once they're fixed. **Moving a store to Shopify, or migrating stores for clients?** [Let's talk](https://www.linkedin.com/in/hamza-khan-48415518a).
+
 ### Selected experiments
 
 <table>
