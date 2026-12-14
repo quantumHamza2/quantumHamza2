@@ -16,9 +16,13 @@ I like the space where **retrieval, machine learning and product engineering** m
 
 ### Now building
 
-<a href="https://github.com/quantumHamza2/migration-audit"><img src="assets/migration-audit.svg" width="100%" alt="Migration Audit — checks that every product came across correctly when a store moves to Shopify from WooCommerce, Square or Adobe Commerce" /></a>
+<a href="https://quantumhamza2.github.io/migration-audit/"><img src="assets/migration-audit.svg" width="100%" alt="Migration Audit — checks that every product came across correctly when a store moves to Shopify from WooCommerce, Square or Adobe Commerce" /></a>
 
-**[Migration Audit](https://github.com/quantumHamza2/migration-audit)** checks a store's catalog after a platform switch. It compares the old platform's product export with the new Shopify catalog and flags missing products, changed prices, hidden items and SKU problems, then re-checks once they're fixed. **Moving a store to Shopify, or migrating stores for clients?** [Let's talk](https://www.linkedin.com/in/hamza-khan-48415518a).
+**[Migration Audit](https://github.com/quantumHamza2/migration-audit)** checks a store's catalog after a platform switch. It compares the old platform's product export with the new Shopify catalog and flags missing products, changed prices, hidden items and SKU problems, then re-checks once they're fixed.
+
+**[▶ Try the free demo](https://quantumhamza2.github.io/migration-audit/try/)** · [Website](https://quantumhamza2.github.io/migration-audit/) · [Sample report](https://quantumhamza2.github.io/migration-audit/sample-report.html) · [Source](https://github.com/quantumHamza2/migration-audit)
+
+**Moving a store to Shopify, or migrating stores for clients?** Audits start at $15 on [Fiverr](https://www.fiverr.com/s/qbj8l5p), or [let's talk](https://www.linkedin.com/in/hamza-khan-48415518a).
 
 ### Selected experiments
 
