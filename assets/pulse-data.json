@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14 14:33 UTC",
+  "updated_at": "2026-12-15 14:12 UTC",
   "data": {
-    "repositories": 8,
+    "repositories": 9,
     "stars": 0,
     "languages": [
       [
@@ -14,7 +14,7 @@
       ],
       [
         "Python",
-        1
+        2
       ],
       [
         "TypeScript",
@@ -22,7 +22,6 @@
       ]
     ],
     "days": [
-      "2026-11-15",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -51,10 +50,10 @@
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "counts": [
-      0,
       0,
       0,
       0,
@@ -83,23 +82,24 @@
       16,
       24,
       8,
-      1
+      2,
+      4
     ],
     "latest": [
       {
         "repo": "Omniop-Ai",
-        "type": "Push",
-        "date": "2026-12-13"
+        "type": "PullRequest",
+        "date": "2026-12-15"
       },
       {
         "repo": "Omniop-Ai",
         "type": "PullRequest",
-        "date": "2026-12-14"
+        "date": "2026-12-15"
       },
       {
         "repo": "Omniop-Ai",
-        "type": "Create",
-        "date": "2026-12-13"
+        "type": "PullRequest",
+        "date": "2026-12-15"
       }
     ]
   }
