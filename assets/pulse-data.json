@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:05 UTC",
+  "updated_at": "2026-12-23 23:17 UTC",
   "data": {
     "repositories": 13,
     "stars": 0,
@@ -83,9 +83,14 @@
       0,
       3,
       0,
-      0
+      1
     ],
     "latest": [
+      {
+        "repo": "Omniop-Ai",
+        "type": "Create",
+        "date": "2026-12-23"
+      },
       {
         "repo": "Omniop-Ai",
         "type": "Push",
@@ -94,11 +99,6 @@
       {
         "repo": "Omniop-Ai",
         "type": "Create",
-        "date": "2026-12-21"
-      },
-      {
-        "repo": "Omniop-Ai",
-        "type": "PullRequest",
         "date": "2026-12-21"
       }
     ]
